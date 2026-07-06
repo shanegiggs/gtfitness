@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GT-FITNESS — Earn it. | Strength &amp; Conditioning, Co. Clare</title>
+  <meta name="description" content="GT-Fitness is a premium strength and conditioning gym in Co. Clare, Ireland. No mirrors. No machines that do the work for you. Just iron and effort. Earn it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230B0B0B'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='Arial Black' fill='%23CCFF00'>GT</text></svg>" />
+</head>
+<body>
+
+  <!-- Film grain + global vignette -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#hero">GT<span class="nav__logo-dash">–</span>FITNESS<span class="nav__logo-dot">.</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#programs">Programs</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--lime nav__cta" href="#pricing">Try for free</a>
+  </header>
+
+  <!-- ============ 1. HERO — scroll-scrubbed chalk cloud ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__media" aria-hidden="true">
+      <video id="heroVideo" muted playsinline preload="auto" src="assets/video/hero-chalk.mp4"></video>
+      <div class="media-vignette"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__kicker reveal-on-load">Strength &amp; Conditioning — Co. Clare, Ireland</p>
+      <h1 class="hero__title" aria-label="GT-FITNESS">
+        <span class="hero__word">GT</span><span class="hero__word hero__word--dash">-</span><span class="hero__word">FITNESS</span>
+      </h1>
+      <p class="hero__motto">Earn it<span class="lime">.</span></p>
+      <div class="hero__actions">
+        <a class="btn btn--lime btn--big" href="#pricing">Try for free</a>
+        <a class="btn btn--ghost btn--big" href="#programs">See the programs</a>
+      </div>
+    </div>
+
+    <div class="hero__hint" aria-hidden="true">
+      <span class="hero__hint-line"></span>
+      <span>Scroll — the work starts here</span>
+    </div>
+  </section>
+
+  <!-- ============ 2. PHILOSOPHY — one line per scroll step ============ -->
+  <section class="philosophy" id="philosophy">
+    <p class="philosophy__label">The philosophy</p>
+    <div class="philosophy__stage">
+      <p class="phil-line"><span class="phil-line__inner">No mirrors<span class="lime">.</span></span></p>
+      <p class="phil-line"><span class="phil-line__inner">No machines that do<br />the work for you<span class="lime">.</span></span></p>
+      <p class="phil-line"><span class="phil-line__inner">Just <span class="lime">iron</span> and <span class="lime">effort</span><span class="lime">.</span></span></p>
+    </div>
+  </section>
+
+  <!-- Marquee divider -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Earn it — Earn it — Earn it — Earn it — Earn it — Earn it — Earn it — Earn it —&nbsp;</span>
+      <span>Earn it — Earn it — Earn it — Earn it — Earn it — Earn it — Earn it — Earn it —&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============ 3. TRAINING PROGRAMS — bento grid / mobile carousel ============ -->
+  <section class="section programs" id="programs">
+    <div class="section__head">
+      <p class="section__label">01 — Training programs</p>
+      <h2 class="section__title">Pick your<br />battle<span class="lime">.</span></h2>
+    </div>
+
+    <div class="bento" id="bentoGrid">
+      <article class="bento__card bento__card--strength" tabindex="0">
+        <video class="bento__video" src="assets/video/iron-barbell.mp4" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+        <div class="media-vignette"></div>
+        <div class="bento__body">
+          <p class="bento__num">01</p>
+          <h3 class="bento__title">Strength</h3>
+          <p class="bento__copy">Barbell-first coaching. Squat, hinge, press, pull — programmed in 12-week blocks and measured in kilos, not vibes.</p>
+          <span class="bento__link">Explore strength <span class="arrow">&#8599;</span></span>
+        </div>
+      </article>
+
+      <article class="bento__card bento__card--conditioning" tabindex="0">
+        <video class="bento__video" src="assets/video/clare-grind.mp4" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+        <div class="media-vignette"></div>
+        <div class="bento__body">
+          <p class="bento__num">02</p>
+          <h3 class="bento__title">Conditioning</h3>
+          <p class="bento__copy">Engine work on the hill, the rower and the sled. Capacity you can spend anywhere.</p>
+          <span class="bento__link">Build the engine <span class="arrow">&#8599;</span></span>
+        </div>
+      </article>
+
+      <article class="bento__card bento__card--team" tabindex="0">
+        <div class="bento__body">
+          <p class="bento__num">03</p>
+          <h3 class="bento__title">Team<br />Training</h3>
+          <p class="bento__copy">Small-group S&amp;C for clubs and crews across Clare. Iron sharpens iron.</p>
+          <span class="bento__link">Bring your squad <span class="arrow">&#8599;</span></span>
+        </div>
+      </article>
+    </div>
+    <div class="bento__dots" id="bentoDots" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ 4. COACHES ============ -->
+  <section class="section coaches" id="coaches">
+    <div class="section__head">
+      <p class="section__label">02 — The coaches</p>
+      <h2 class="section__title">Coached, not<br />babysat<span class="lime">.</span></h2>
+    </div>
+
+    <div class="coaches__grid">
+      <article class="coach-card">
+        <div class="coach-card__media">
+          <img src="assets/img/coach-cian.jpg" alt="Cian Murphy, Head Coach" loading="lazy" />
+          <div class="media-vignette"></div>
+        </div>
+        <div class="coach-card__meta">
+          <h3>Cian Murphy</h3>
+          <p class="coach-card__role">Head Coach · Strength</p>
+          <p class="coach-card__cred">14 years under the bar. Ennis born and built.</p>
+        </div>
+      </article>
+
+      <article class="coach-card">
+        <div class="coach-card__media">
+          <img src="assets/img/coach-aoife.jpg" alt="Aoife Brennan, Powerlifting Coach" loading="lazy" />
+          <div class="media-vignette"></div>
+        </div>
+        <div class="coach-card__meta">
+          <h3>Aoife Brennan</h3>
+          <p class="coach-card__role">Powerlifting · Barbell</p>
+          <p class="coach-card__cred">National 75&nbsp;kg medallist. Technique obsessive.</p>
+        </div>
+      </article>
+
+      <article class="coach-card">
+        <div class="coach-card__media">
+          <img src="assets/img/coach-sean.jpg" alt="Seán Keane, Conditioning Coach" loading="lazy" />
+          <div class="media-vignette"></div>
+        </div>
+        <div class="coach-card__meta">
+          <h3>Seán Keane</h3>
+          <p class="coach-card__role">Conditioning · Engine</p>
+          <p class="coach-card__cred">Former inter-county engine. Owns the hill sessions.</p>
+        </div>
+      </article>
+
+      <article class="coach-card">
+        <div class="coach-card__media">
+          <img src="assets/img/coach-niamh.jpg" alt="Niamh Gallagher, Team Training Coach" loading="lazy" />
+          <div class="media-vignette"></div>
+        </div>
+        <div class="coach-card__meta">
+          <h3>Niamh Gallagher</h3>
+          <p class="coach-card__role">Team Training</p>
+          <p class="coach-card__cred">Club S&amp;C, juniors to seniors, all over Clare.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 5. RESULTS STRIP ============ -->
+  <section class="results" id="results">
+    <div class="results__grid">
+      <div class="stat">
+        <p class="stat__value"><span class="stat__num" data-count="480">0</span><span class="stat__suffix">+</span></p>
+        <p class="stat__label">Active members</p>
+      </div>
+      <div class="stat">
+        <p class="stat__value"><span class="stat__num" data-count="312">0</span></p>
+        <p class="stat__label">PRs this month</p>
+      </div>
+      <div class="stat">
+        <p class="stat__value"><span class="stat__num" data-count="9">0</span></p>
+        <p class="stat__label">Years open</p>
+      </div>
+      <div class="stat">
+        <p class="stat__value"><span class="stat__num" data-count="26">0</span></p>
+        <p class="stat__label">Classes a week</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. MEMBERSHIP PRICING ============ -->
+  <section class="section pricing" id="pricing">
+    <div class="section__head">
+      <p class="section__label">03 — Membership</p>
+      <h2 class="section__title">Pay for coaching,<br />not chrome<span class="lime">.</span></h2>
+    </div>
+
+    <div class="pricing__grid">
+      <article class="price-card">
+        <h3 class="price-card__tier">Iron</h3>
+        <p class="price-card__amount">&euro;49<span>/month</span></p>
+        <ul class="price-card__features">
+          <li>Open gym, all hours</li>
+          <li>Monthly programming board</li>
+          <li>Member events &amp; comps</li>
+          <li>No sign-up fee</li>
+        </ul>
+        <a class="btn btn--ghost price-card__cta" href="#contact">Start training</a>
+      </article>
+
+      <article class="price-card price-card--featured">
+        <span class="price-card__badge">First week free</span>
+        <h3 class="price-card__tier">Fit Clare</h3>
+        <p class="price-card__amount">&euro;79<span>/month</span></p>
+        <ul class="price-card__features">
+          <li>Everything in Iron</li>
+          <li>Unlimited coached classes</li>
+          <li>Quarterly 1:1 review</li>
+          <li>InBody scan every 8 weeks</li>
+        </ul>
+        <a class="btn btn--lime price-card__cta" href="#contact">Claim your free week</a>
+      </article>
+
+      <article class="price-card">
+        <h3 class="price-card__tier">Elite</h3>
+        <p class="price-card__amount">&euro;119<span>/month</span></p>
+        <ul class="price-card__features">
+          <li>Everything in Fit Clare</li>
+          <li>Individualised program</li>
+          <li>Weekly 1:1 coaching</li>
+          <li>Competition prep</li>
+        </ul>
+        <a class="btn btn--ghost price-card__cta" href="#contact">Go elite</a>
+      </article>
+    </div>
+    <p class="pricing__note">No sign-up fees. Cancel any time. You just have to show up.</p>
+  </section>
+
+  <!-- ============ 7. FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__grid">
+      <div class="footer__col footer__col--schedule">
+        <h3 class="footer__heading">Opening hours</h3>
+        <table class="schedule">
+          <tbody>
+            <tr><th scope="row">Mon — Fri</th><td>06:00 — 21:00</td></tr>
+            <tr><th scope="row">Saturday</th><td>08:00 — 14:00</td></tr>
+            <tr><th scope="row">Sunday</th><td>09:00 — 12:00 <span class="schedule__note">open gym</span></td></tr>
+            <tr><th scope="row">Bank holidays</th><td>09:00 — 12:00</td></tr>
+          </tbody>
+        </table>
+        <p class="footer__address">Gort Road Business Park,<br />Ennis, Co. Clare, Ireland</p>
+      </div>
+
+      <div class="footer__col footer__col--map">
+        <h3 class="footer__heading">Find the shed</h3>
+        <div class="map-wrap">
+          <iframe
+            title="Map — GT-Fitness, Ennis, Co. Clare"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-9.20%2C52.70%2C-8.75%2C53.00&amp;layer=mapnik&amp;marker=52.8436%2C-8.9864"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="media-vignette"></div>
+        </div>
+      </div>
+
+      <div class="footer__col footer__col--signup">
+        <h3 class="footer__heading">The programming letter</h3>
+        <p class="footer__blurb">One email a month. The next block, the standards, the results. No spam — just work.</p>
+        <form class="signup" id="signupForm" novalidate>
+          <label class="visually-hidden" for="signupEmail">Email address</label>
+          <input type="email" id="signupEmail" name="email" placeholder="you@earnedit.ie" required />
+          <button class="btn btn--lime" type="submit">Sign up</button>
+        </form>
+        <p class="signup__msg" id="signupMsg" role="status"></p>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <p>&copy; 2026 GT-Fitness — Co. Clare, Ireland</p>
+      <p class="footer__motto">Earn it<span class="lime">.</span></p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
